@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/addyosmani-gemini-cli-tips-badge.png)](https://mseep.ai/app/addyosmani-gemini-cli-tips)
+
 # Gemini CLI Tips & Tricks
 
 **This guide covers \~30 pro-tips for effectively using Gemini CLI for agentic coding**
